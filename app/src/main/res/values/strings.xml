@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AmuletOfHope</string>
+    <string name="amulet_description">Amulet of Hope. Rotate the crown to change its color.</string>
+</resources>
